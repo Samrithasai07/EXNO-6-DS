@@ -133,7 +133,11 @@ plt.show()
 
 ## SUMMARY
 
+This experiment focuses on performing Data Visualization using the Seaborn Python library. First, the required libraries such as Pandas, Seaborn and Matplotlib are imported, and the Titanic dataset is loaded for analysis. Different visualization techniques are applied to understand the data and identify important patterns.
 
+A Line Plot and Multi-Line Plot are created to represent changes in data. Bar Charts, Scatter Plots and Bubble Charts are used to understand the relationships between different features such as passenger age, fare and passenger class. Histogram, Box Plot, Violin Plot and Density Plot are used to study data distribution and identify variations in the dataset.
+
+Finally, a Heatmap is created to show the correlation between numerical features. These visualizations help us understand the dataset more clearly through graphical representation. Thus, different data visualization techniques are successfully implemented using the Seaborn library.
 
 ## Result:
 Thus, the Data Visualization using seaborn python library for the given data is implemented successfully
